@@ -1,0 +1,1 @@
+At sample 53440 (during the first mult_by_2 operation in MixColumns), the power trace shows two distinct amplitude levels: a higher bump (ca. 100–108) when the additional reduction is skipped (MSB = 0), and a lower bump (ca. 78–92) when it is executed (MSB = 1) -> this difference directly leaks the MSB of the S-box output and reading it off classifies each individual trace.
