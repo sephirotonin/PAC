@@ -9,7 +9,7 @@ N_PROFILING_FILES = 50
 N_ATTACK_FILES = 10
 N_POINTS_PER_TRACE = 6000
 AES_STATE_BYTES = 16 # pro block
-N_HD_CLASSES = 9 # hamming distance
+N_HD_CLASSES = 9 # hamming distanz
 N_POI = 100
 
 # entry per record: nop(4) + trace(6000) +key(16) + pt(16) + ct(16)
@@ -71,7 +71,7 @@ def load_profiling_data():
     return pt, key, traces
 
 
-# hamming distance zwischen plaintext byte and ShiftRows output
+# hamming distanz zwischen plaintext byte and ShiftRows output
 def compute_hd(pt, key, byte_idx):
     src_byte_idx = SHIFTROWS_IDX[byte_idx] # key/plaintext byte für diesen slot
     sbox_out = sbox[pt[:,src_byte_idx] ^ key[:,src_byte_idx]]  # AddRoundKey + SubBytes
