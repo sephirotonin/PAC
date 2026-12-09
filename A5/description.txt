@@ -1,0 +1,1 @@
+The full key was reliably recovered using well under 100 of the available 1000 attack traces, since the slowest byte slot (4) needed 78 traces and the fastest (10) only 9 (see plot_over_traces_*.png, traces_until_stable_rank1.txt / first_stable_rank1_index()).

@@ -1,0 +1,16 @@
+  byte slot 0: 14 traces
+  byte slot 1: 24 traces
+  byte slot 2: 13 traces
+  byte slot 3: 41 traces
+  byte slot 4: 78 traces
+  byte slot 5: 58 traces
+  byte slot 6: 69 traces
+  byte slot 7: 20 traces
+  byte slot 8: 24 traces
+  byte slot 9: 67 traces
+  byte slot 10: 9 traces
+  byte slot 11: 18 traces
+  byte slot 12: 76 traces
+  byte slot 13: 42 traces
+  byte slot 14: 14 traces
+  byte slot 15: 22 traces
