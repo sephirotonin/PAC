@@ -220,7 +220,7 @@ def write_stable_file(out_path, stable_counts, n_traces_available):
     file = open(out_path, "w")
     i = 0
     for count in stable_counts:
-        file.write("  byte slot " + str(i) + ": " + str(count) + " traces\n")
+        file.write("byte slot " + str(i) + ": " + str(count) + " traces\n")
         i += 1
     file.close()
 
